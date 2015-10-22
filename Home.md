@@ -1,6 +1,6 @@
 Welcome to the linux-usb-zerocopy wiki!
 
-This repository is meant to help bringing usb zerocopy Support to Linux mainline. There was a first post to the kernel mailing list which got some Attention, but the Project paused thereafter.
+This repository is meant to help bringing usb zerocopy Support to Linux mainline. There was a first post to the kernel mailing list which got some Attention, but the project paused thereafter.
 
 The first message to the kernel mailinglist was:
 
